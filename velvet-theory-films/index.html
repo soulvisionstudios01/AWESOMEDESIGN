@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Velvet Theory Films — Pre-Wedding Films &amp; Stills | Hyderabad</title>
+<meta name="description" content="Velvet Theory Films is a premium pre-wedding house. Documentary-style, unposed, unforgettable films and stills. A house of Soul Vision Studios." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Italiana&family=Pinyon+Script&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2340131D'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23F2EBDD' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ══════════ PRELOADER ══════════ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__seal">
+    <span class="seal-ring"></span>
+    <span class="seal-letter">V</span>
+  </div>
+  <p class="preloader__word">VELVET THEORY</p>
+  <p class="preloader__sub">FILMS · A HOUSE OF SOUL VISION STUDIOS</p>
+  <div class="preloader__bar"><span></span></div>
+</div>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<header class="topbar" id="topbar">
+  <button class="topbar__menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+    <span class="menu-lines"><span></span><span></span></span>
+    <span class="menu-label">MENU</span>
+  </button>
+
+  <a class="topbar__logo" href="#hero" aria-label="Velvet Theory Films — home">
+    <span class="logo-mark">V</span>
+    <span class="logo-words">
+      <span class="logo-name">VELVET THEORY</span>
+      <span class="logo-sub">FILMS</span>
+    </span>
+  </a>
+
+  <nav class="topbar__nav" aria-label="Primary">
+    <a href="#gallery">Gallery</a>
+    <a href="#stills">Stills</a>
+    <a href="#films">Films</a>
+    <a href="#experience">Experience</a>
+    <a href="#kind-words">Kind Words</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <div class="topbar__right">
+    <span class="topbar__socials">
+      <a href="#" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="#" aria-label="YouTube" title="YouTube">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10.5 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </span>
+    <a class="btn btn--pill btn--oxblood topbar__cta" href="#inquire">INQUIRE NOW</a>
+  </div>
+</header>
+
+<!-- ══════════ MOBILE MENU ══════════ -->
+<div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+  <button class="menu-overlay__close" id="menuClose" aria-label="Close menu">✕</button>
+  <nav class="menu-overlay__nav">
+    <a href="#hero"><span>01</span>Home</a>
+    <a href="#gallery"><span>02</span>Gallery</a>
+    <a href="#stills"><span>03</span>Stills</a>
+    <a href="#films"><span>04</span>Films</a>
+    <a href="#experience"><span>05</span>Experience</a>
+    <a href="#kind-words"><span>06</span>Kind Words</a>
+    <a href="#faq"><span>07</span>FAQ</a>
+    <a href="#inquire"><span>08</span>Inquire</a>
+  </nav>
+  <p class="menu-overlay__foot">Pre-wedding films &amp; stills · Hyderabad, India<br/>A house of Soul Vision Studios</p>
+</div>
+
+<main>
+
+<!-- ══════════ 01 · HERO — background embedded video ══════════ -->
+<section class="hero" id="hero">
+  <div class="hero__media">
+    <!-- Fallback still (Ken Burns) — visible if video can't load -->
+    <img class="hero__fallback" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80&auto=format&fit=crop" alt="" />
+    <!--
+      BACKGROUND FILM — swap these sources with your own MP4 when ready.
+      Poster below is a confirmed Mixkit frame; if the video fails, the
+      Ken Burns still + film grain keep the hero alive.
+    -->
+    <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="auto"
+      poster="https://assets.mixkit.co/videos/40601/40601-thumb-720-0.jpg">
+      <source src="https://assets.mixkit.co/videos/40601/40601-720.mp4" type="video/mp4" />
+      <source src="https://assets.mixkit.co/videos/40601/40601-1080.mp4" type="video/mp4" />
+    </video>
+    <div class="hero__scrim"></div>
+    <div class="hero__grain" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero__inner wrap">
+    <p class="eyebrow eyebrow--light reveal">PRE-WEDDING FILMMAKERS · HYDERABAD, INDIA</p>
+    <h1 class="hero__title reveal">
+      CAPTURING <em>real</em><br />
+      EMOTIONS &amp;<br />
+      <em>intimate</em> MOMENTS
+    </h1>
+    <p class="hero__sub reveal">Documentary-style pre-wedding films &amp; stills — unposed, unforgettable.<br />We don’t shoot weddings. We shoot the story before it.</p>
+    <div class="hero__ctas reveal">
+      <a class="btn btn--pill btn--oxblood" href="#inquire">BEGIN YOUR STORY</a>
+      <button class="btn btn--ghost-light" data-open-film>
+        <span class="play-dot"><svg viewBox="0 0 24 24" width="12" height="12"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        WATCH THE FILM
+      </button>
+    </div>
+  </div>
+
+  <div class="hero__foot">
+    <span class="hero__foot-left">EST. MMXXVI · A HOUSE OF SOUL VISION STUDIOS</span>
+    <span class="hero__scroll"><span class="scroll-line"></span> SCROLL</span>
+    <span class="hero__foot-right">PRE-WEDDING ONLY</span>
+  </div>
+</section>
+
+<!-- ══════════ MARQUEE ══════════ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>ARTISTIC</span><i>·</i><span>LUXURY</span><i>·</i><span>ROMANTIC</span><i>·</i><span>CONFIDENT</span><i>·</i><span>GRACEFUL</span><i>·</i>
+    <span>ARTISTIC</span><i>·</i><span>LUXURY</span><i>·</i><span>ROMANTIC</span><i>·</i><span>CONFIDENT</span><i>·</i><span>GRACEFUL</span><i>·</i>
+  </div>
+</div>
+
+<!-- ══════════ 02 · SCROLL GALLERY ══════════ -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">ARTISTIC · LUXURY · ROMANTIC · CONFIDENT · GRACEFUL</p>
+      <h2 class="section-head__title">Preserving the <em>fleeting in-between</em><br />moments that define your love story</h2>
+      <div class="gallery__controls">
+        <span class="gallery__label">SCROLL GALLERY <span class="gallery__arrows"><button id="galPrev" aria-label="Previous">←</button><button id="galNext" aria-label="Next">→</button></span></span>
+        <a class="btn btn--pill btn--outline" href="#films">VIEW PORTFOLIO</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery__strip" id="galleryStrip" tabindex="0" aria-label="Pre-wedding gallery — drag or scroll">
+    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=900&q=80&auto=format&fit=crop" alt="Couple embracing in soft light" data-full="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1600&q=85&auto=format&fit=crop" /><figcaption>Aarav &amp; Meera · Udaipur</figcaption></figure>
+    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=900&q=80&auto=format&fit=crop" alt="Couple holding hands at sunset" data-full="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=85&auto=format&fit=crop" /><figcaption>Kabir &amp; Sana · Goa</figcaption></figure>
+    <figure class="gallery__item gallery__item--tall"><img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=900&q=80&auto=format&fit=crop" alt="Couple laughing together" data-full="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=1600&q=85&auto=format&fit=crop" /><figcaption>Arjun &amp; Priya · Hyderabad</figcaption></figure>
+    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?w=900&q=80&auto=format&fit=crop" alt="Couple in warm evening light" data-full="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?w=1600&q=85&auto=format&fit=crop" /><figcaption>Rohan &amp; Ananya · Jaipur</figcaption></figure>
+    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=900&q=80&auto=format&fit=crop" alt="Bride in traditional dress" data-full="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=85&auto=format&fit=crop" /><figcaption>Zoya &amp; Imran · Lucknow</figcaption></figure>
+    <figure class="gallery__item gallery__item--tall"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900&q=80&auto=format&fit=crop" alt="Couple walking together" data-full="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=85&auto=format&fit=crop" /><figcaption>Dev &amp; Tara · Kerala</figcaption></figure>
+    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=900&q=80&auto=format&fit=crop" alt="Couple smiling at each other" data-full="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1600&q=85&auto=format&fit=crop" /><figcaption>Nikhil &amp; Riya · Mumbai</figcaption></figure>
+    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=900&q=80&auto=format&fit=crop" alt="Couple holding hands" data-full="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1600&q=85&auto=format&fit=crop" /><figcaption>Aditya &amp; Kavya · Bengaluru</figcaption></figure>
+  </div>
+  <div class="gallery__progress"><span id="galleryProgress"></span></div>
+  <p class="gallery__hint">Drag to explore · Click any frame to view</p>
+</section>
+
+<!-- ══════════ 03 · PHILOSOPHY ══════════ -->
+<section class="philosophy" id="philosophy">
+  <div class="wrap philosophy__grid">
+    <div class="philosophy__text reveal">
+      <p class="eyebrow">A FEELING PRESERVED IN EVERY FRAME</p>
+      <h2 class="philosophy__title">YEARS FROM NOW, YOU’LL LOOK BACK AND SAY, <em>that was us</em> AND RELIVE THOSE PRECIOUS MOMENTS.</h2>
+      <span class="rule rule--brass"></span>
+      <p class="philosophy__body">Images that preserve who you are, long after the moment fades — capturing not only how it looked, but how it felt. The connection, the energy, and the quiet in-between. So when you revisit them years later, they don’t simply remind you — they take you back.</p>
+      <a class="btn btn--rect btn--oxblood" href="#inquire">LET’S TELL YOUR STORY</a>
+      <ul class="philosophy__stats">
+        <li><strong>120+</strong><span>Pre-wedding films</span></li>
+        <li><strong>09</strong><span>Years of seeing</span></li>
+        <li><strong>4.9</strong><span>Couple rating</span></li>
+      </ul>
+    </div>
+    <div class="philosophy__media reveal">
+      <span class="dashed-ring" aria-hidden="true"></span>
+      <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1000&q=80&auto=format&fit=crop" alt="Couple in motion, laughing" />
+      <p class="philosophy__caption">Made of moments, not poses.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 04 · FEATURED STILLS ══════════ -->
+<section class="stills" id="stills">
+  <div class="wrap">
+    <div class="stills__head reveal">
+      <h2 class="stills__title">FEATURED<br />STILLS</h2>
+      <p class="stills__note">For the moments<br />that move you</p>
+    </div>
+  </div>
+  <div class="stills__collage" id="stillsCollage" aria-live="polite">
+    <figure class="stills__img stills__img--a"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&q=80&auto=format&fit=crop" alt="Bridal portrait" /></figure>
+    <figure class="stills__img stills__img--b"><img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=800&q=80&auto=format&fit=crop" alt="Bride detail" /></figure>
+    <figure class="stills__img stills__img--c"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80&auto=format&fit=crop" alt="Couple with sparklers" /></figure>
+    <figure class="stills__img stills__img--d"><img src="https://images.unsplash.com/photo-1526045478516-99145907023c?w=800&q=80&auto=format&fit=crop" alt="Couple embracing" /></figure>
+  </div>
+  <div class="wrap stills__foot reveal">
+    <span class="stills__nav"><button id="stillsPrev">PREV</button><i>/</i><button id="stillsNext">NEXT</button></span>
+    <span class="stills__count" id="stillsCount">01 — 04</span>
+    <a class="btn btn--rect btn--bone" href="#gallery">VIEW MORE MOMENTS</a>
+  </div>
+</section>
+
+<!-- ══════════ 05 · HIGHLIGHTS / FEATURED FILMS ══════════ -->
+<section class="films" id="films">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 class="films__title">HIGHLIGHTS <span>FROM THE PORTFOLIO</span></h2>
+    </div>
+    <div class="films__grid">
+      <article class="film-card reveal">
+        <button class="film-card__media" data-open-film aria-label="Watch Aarav and Meera film">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80&auto=format&fit=crop" alt="Aarav and Meera pre-wedding film still" />
+          <span class="film-card__play"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        </button>
+        <h3>AARAV &amp; MEERA</h3>
+        <p>Udaipur · Lake Palace · 2026</p>
+        <button class="film-card__link" data-open-film>VIEW FILM →</button>
+      </article>
+
+      <article class="film-card film-card--arch reveal">
+        <button class="film-card__media" data-open-film aria-label="Watch Kabir and Sana film">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80&auto=format&fit=crop" alt="Kabir and Sana pre-wedding film still" />
+          <span class="film-card__play"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        </button>
+        <h3>KABIR &amp; SANA</h3>
+        <p>Goa · Palolem · 2026</p>
+        <button class="film-card__link" data-open-film>VIEW FILM →</button>
+      </article>
+
+      <article class="film-card reveal">
+        <button class="film-card__media" data-open-film aria-label="Watch Arjun and Priya film">
+          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80&auto=format&fit=crop" alt="Arjun and Priya pre-wedding film still" />
+          <span class="film-card__play"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        </button>
+        <h3>ARJUN &amp; PRIYA</h3>
+        <p>Hyderabad · Falaknuma · 2025</p>
+        <button class="film-card__link" data-open-film>VIEW FILM →</button>
+      </article>
+    </div>
+    <div class="films__foot reveal">
+      <a class="btn btn--pill btn--outline" href="#gallery">EXPLORE FULL PORTFOLIO</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 06 · THE EXPERIENCE ══════════ -->
+<section class="experience" id="experience">
+  <div class="wrap">
+    <div class="experience__head reveal">
+      <p class="eyebrow">EXPERIENCE REAL EMOTIONS, REAL MOMENTS, REAL PRE-WEDDINGS</p>
+      <h2 class="experience__title">Capturing real emotions and intimate moments, preserving your story for <em>eternity</em></h2>
+      <p class="experience__body">Your pre-wedding is one of the most important days of your life — filled with love, joy, and unforgettable moments. Our candid photography and film services ensure you can relive the genuine emotions for years to come.</p>
+    </div>
+
+    <div class="experience__grid">
+      <figure class="experience__img experience__img--left reveal"><img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=800&q=80&auto=format&fit=crop" alt="Filmmaker at work" /><figcaption>We observe.</figcaption></figure>
+
+      <ol class="experience__steps reveal">
+        <li>
+          <span class="step__numeral">I</span>
+          <h3>Observe</h3>
+          <p>We arrive early. We say little. The film writes itself — we watch before we ever lift the camera.</p>
+        </li>
+        <li>
+          <span class="step__numeral">II</span>
+          <h3>Direct, softly</h3>
+          <p>Gentle prompts, never poses. A walk, a laugh, a hand held a second longer. That’s the direction.</p>
+        </li>
+        <li>
+          <span class="step__numeral">III</span>
+          <h3>Edit, honestly</h3>
+          <p>Sound is story. We cut for feeling, not spectacle — timeless over trending, always.</p>
+        </li>
+      </ol>
+
+      <figure class="experience__img experience__img--right reveal"><img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=800&q=80&auto=format&fit=crop" alt="Photographer framing a shot" /><figcaption>We remember.</figcaption></figure>
+    </div>
+
+    <div class="deliverables reveal">
+      <h3 class="deliverables__title">WHAT YOU RECEIVE</h3>
+      <ul>
+        <li><span>The Teaser</span><span>60-sec film</span></li>
+        <li><span>The Feature</span><span>4–6 min film</span></li>
+        <li><span>The Stills</span><span>300+ edited frames</span></li>
+        <li><span>The Heirloom</span><span>Fine-art album</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 07 · KIND WORDS ══════════ -->
+<section class="kindwords" id="kind-words">
+  <img class="kindwords__bg" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1920&q=80&auto=format&fit=crop" alt="" />
+  <div class="kindwords__scrim"></div>
+  <div class="wrap">
+    <article class="kindwords__card reveal" id="kindCard">
+      <span class="kindwords__thumb"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=300&q=80&auto=format&fit=crop" alt="" /></span>
+      <p class="eyebrow">KIND WORDS</p>
+      <blockquote class="kindwords__quote" id="kindQuote">“VELVET THEORY CAUGHT THE PRICELESS MOMENTS, PERFECTLY!”</blockquote>
+      <p class="kindwords__body" id="kindBody">We hired them for our pre-wedding and they delivered far more than a film. They advised us, calmed our big crazy family, and helped us actually enjoy the day. Our entire family was blown away by the pictures. We find ourselves going through the film quite often — and we are blown away every single time.</p>
+      <p class="kindwords__sign" id="kindSign">— Ananya &amp; Rohan</p>
+      <div class="kindwords__nav">
+        <button id="kindPrev" aria-label="Previous testimonial">←</button>
+        <span class="kindwords__dots" id="kindDots"></span>
+        <button id="kindNext" aria-label="Next testimonial">→</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════ FEATURED IN ══════════ -->
+<section class="featured">
+  <div class="wrap featured__inner reveal">
+    <span class="featured__label">FEATURED IN</span>
+    <span class="featured__logos">
+      <span>VOGUE <em>INDIA</em></span>
+      <span>WedMeGood</span>
+      <span>SHAADISAGA</span>
+      <span>WeddingWire</span>
+      <span>ZoWed</span>
+      <span>POPXOXO</span>
+    </span>
+  </div>
+</section>
+
+<!-- ══════════ 08 · FAQ ══════════ -->
+<section class="faq" id="faq">
+  <div class="wrap faq__wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">QUESTIONS, ANSWERED SOFTLY</p>
+      <h2 class="faq__title">Before you <em>begin</em></h2>
+    </div>
+    <div class="faq__list reveal">
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">What does “Velvet Theory” mean?<span class="faq__icon">+</span></button>
+        <div class="faq__a"><p><strong>Velvet</strong> is the softness — the way love feels when it isn’t performing. <strong>Theory</strong> is the intentional way we see it: light, patience, and restraint. <strong>Films</strong> is what remains. Together: an artistic approach to seeing love, honestly.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Do you shoot weddings?<span class="faq__icon">+</span></button>
+        <div class="faq__a"><p>No — and that’s deliberate. Velvet Theory Films is a pre-wedding house, only pre-wedding. We believe the story before the wedding deserves its own craft, its own day, its own film. Nothing else.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">Does documentary-style mean no direction?<span class="faq__icon">+</span></button>
+        <div class="faq__a"><p>Not at all. We direct softly — a walk, a laugh, a hand held a second longer. We never manufacture memories; we recognise them. You’ll always know what to do, and never feel posed.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">How far ahead should we book?<span class="faq__icon">+</span></button>
+        <div class="faq__a"><p>Four to six weeks is ideal — it gives us time to meet, scout your location, and plan the light. We take a limited number of stories each season so every film gets the attention it deserves.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 09 · INQUIRE ══════════ -->
+<section class="inquire" id="inquire">
+  <div class="wrap inquire__grid">
+    <div class="inquire__text reveal">
+      <p class="eyebrow eyebrow--light">THE INVITATION</p>
+      <h2 class="inquire__title">Let your story<br />be <em>seen.</em></h2>
+      <p class="inquire__body">Tell us about the two of you — where you met, where you’ll shoot, what you want to remember. We reply within 24 hours, personally.</p>
+      <ul class="inquire__contact">
+        <li><span>STUDIO</span><a href="mailto:hello@velvettheoryfilms.in">hello@velvettheoryfilms.in</a></li>
+        <li><span>PHONE</span><a href="tel:+919876543210">+91 98765 43210</a></li>
+        <li><span>BASED IN</span><span>Hyderabad, India · Travel worldwide</span></li>
+      </ul>
+    </div>
+
+    <form class="inquire__form reveal" id="inquireForm" novalidate>
+      <div class="form__row">
+        <label>YOUR NAMES<input type="text" name="names" placeholder="Ananya &amp; Rohan" required /></label>
+        <label>PHONE<input type="tel" name="phone" placeholder="+91 …" required /></label>
+      </div>
+      <div class="form__row">
+        <label>SHOOT DATE<input type="date" name="date" required /></label>
+        <label>CITY / LOCATION<input type="text" name="city" placeholder="Hyderabad" required /></label>
+      </div>
+      <label>THE FILM YOU’RE DREAMING OF
+        <select name="package" required>
+          <option value="">Select a collection…</option>
+          <option>The Teaser — 60-sec film + stills</option>
+          <option>The Feature — 4–6 min film + stills</option>
+          <option>The Heirloom — film, stills &amp; fine-art album</option>
+          <option>Not sure yet — guide us</option>
+        </select>
+      </label>
+      <label>YOUR STORY<textarea name="message" rows="4" placeholder="How you met, the vibe you love, anything we should know…"></textarea></label>
+      <p class="form__error" id="formError" role="alert"></p>
+      <button class="btn btn--pill btn--bone" type="submit">BEGIN YOUR FILM →</button>
+      <p class="form__note">Demo form — no data leaves your browser. Backend coming soon.</p>
+    </form>
+
+    <div class="inquire__success" id="inquireSuccess" hidden>
+      <span class="success__seal">✓</span>
+      <h3>Received, with gratitude.</h3>
+      <p>Your story is with us. We’ll write back within 24 hours — personally, not automatically.</p>
+      <button class="btn btn--pill btn--outline-light" id="successReset">SEND ANOTHER</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer">
+  <div class="footer__top wrap">
+    <div class="footer__col footer__why">
+      <h4>OUR WHY</h4>
+      <p>To allow beautiful, natural moments to effortlessly unfold and be authentically captured.</p>
+      <p class="footer__loc">HYDERABAD <span>◆</span> INDIA</p>
+    </div>
+    <div class="footer__col footer__brand">
+      <span class="footer__seal"><span class="seal-ring"></span><span class="seal-letter">V</span></span>
+      <p class="footer__wordmark">VELVET THEORY <em>FILMS</em></p>
+      <p class="footer__house">A HOUSE OF SOUL VISION STUDIOS</p>
+    </div>
+    <div class="footer__col footer__links">
+      <nav>
+        <a href="#hero">HOME</a><a href="#experience">EXPERIENCE</a>
+        <a href="#gallery">GALLERY</a><a href="#faq">FAQS</a>
+        <a href="#films">FILMS</a><a href="#inquire">INQUIRE</a>
+      </nav>
+      <span class="footer__socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="YouTube">YouTube</a>
+        <a href="#" aria-label="Vimeo">Vimeo</a>
+      </span>
+    </div>
+  </div>
+  <div class="footer__bar wrap">
+    <span>© <span id="year">2026</span> VELVET THEORY FILMS</span>
+    <span>DOCUMENTARY-STYLE · UNPOSED · UNFORGETTABLE</span>
+    <button class="footer__top-btn" id="toTop" aria-label="Back to top">↑ TOP</button>
+  </div>
+</footer>
+
+<!-- ══════════ LIGHTBOX ══════════ -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Gallery image viewer">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
+  <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">←</button>
+  <img id="lightboxImg" src="" alt="" />
+  <p class="lightbox__caption" id="lightboxCaption"></p>
+  <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">→</button>
+</div>
+
+<!-- ══════════ FILM MODAL ══════════ -->
+<div class="film-modal" id="filmModal" aria-hidden="true" role="dialog" aria-label="Film player">
+  <div class="film-modal__backdrop" data-close-film></div>
+  <div class="film-modal__box">
+    <button class="film-modal__close" data-close-film aria-label="Close film">✕</button>
+    <p class="eyebrow eyebrow--light">VELVET THEORY FILMS · FEATURED FILM</p>
+    <!-- Swap this video with your own film file / YouTube embed when ready. -->
+    <video class="film-modal__video" id="modalVideo" controls playsinline preload="metadata"
+      poster="https://assets.mixkit.co/videos/40601/40601-thumb-720-0.jpg">
+      <source src="https://assets.mixkit.co/videos/40601/40601-720.mp4" type="video/mp4" />
+      <source src="https://assets.mixkit.co/videos/40601/40601-1080.mp4" type="video/mp4" />
+    </video>
+    <p class="film-modal__caption">“Watch the NEXT DAY EDITS” — fine-art documentary pre-wedding film. You deserve a memory as unique as you.</p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
