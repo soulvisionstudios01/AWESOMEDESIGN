@@ -449,14 +449,20 @@
   splitEls.forEach(function (el) { if (splitIO) splitIO.observe(el); else el.classList.add('is-in'); });
 
   /* Frames: clip-wipe reveal */
+  /* Observe the grid, not the clipped frames: a clip-path hides the
+     frame from IntersectionObserver, so it would never trigger. */
   var clipEls = $$('.frame');
   clipEls.forEach(function (f) { f.classList.add('clip'); });
+  var revealGrid = function (grid) {
+    $$('.frame', grid).forEach(function (f) { f.classList.add('is-in'); });
+  };
+  var grids = $$('.stagger');
   if ('IntersectionObserver' in window && !reduce) {
     var clipIO = new IntersectionObserver(function (es) {
-      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); clipIO.unobserve(en.target); } });
-    }, { threshold: 0.2 });
-    clipEls.forEach(function (f) { clipIO.observe(f); });
-  } else { clipEls.forEach(function (f) { f.classList.add('is-in'); }); }
+      es.forEach(function (en) { if (en.isIntersecting) { revealGrid(en.target); clipIO.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    grids.forEach(function (g) { clipIO.observe(g); });
+  } else { grids.forEach(revealGrid); }
 
   /* Scroll progress + pinned horizontal strip */
   var progbar = $('#progbar'), hs = $('.hstrip'), ht = $('#hTrack');

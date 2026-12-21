@@ -113,11 +113,11 @@ h2 em,.italic{font-family:var(--serif);font-style:italic;font-weight:400;font-si
 .hero{position:relative;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;max-width:1400px;margin:0 auto;padding:150px var(--g) 110px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 50% 60% at 78% 40%,rgba(184,154,104,.22),transparent 70%),radial-gradient(ellipse 40% 50% at 10% 100%,rgba(96,38,50,.10),transparent 70%)}
 .hero__copy{position:relative;z-index:2}
-.hero__title{font-family:var(--serif);font-weight:400;font-size:clamp(70px,10vw,168px);line-height:.88;letter-spacing:-.04em;margin-bottom:34px}
+.hero__title{font-family:var(--serif);font-weight:400;font-size:clamp(64px,8.6vw,140px);line-height:.92;letter-spacing:-.04em;margin-bottom:6px}
 .hero__title .hl{display:block}
 .hero__title .big{font-size:1em}
 .hero__title em.italic{font-size:.7em;color:var(--oxblood-l);margin-left:.04em}
-.hero__script{position:absolute;right:-8px;top:58%;font-size:clamp(40px,4.6vw,66px);color:var(--brass-d);z-index:3;animation:float 9s ease-in-out infinite}
+.hero__script{display:block;font-size:clamp(40px,4.4vw,60px);color:var(--brass-d);margin:-6px 0 34px 6%;transform:rotate(-3deg);transform-origin:left;animation:float 9s ease-in-out infinite}
 .hero__lede{max-width:44ch;font-size:clamp(18px,1.4vw,20px);line-height:1.6;color:var(--body);margin-bottom:40px}
 .hero__cta{display:flex;align-items:center;gap:30px;flex-wrap:wrap;margin-bottom:60px}
 .hero__facts{display:flex;gap:44px;padding-top:28px;border-top:1px solid var(--hair)}
@@ -426,9 +426,10 @@ html.js .offer__list .reveal:nth-child(5){transition-delay:.32s}
   .badge{width:118px;height:118px;right:-6px}
   .badge__c{font-size:34px}
   .badge text{font-size:10px}
-  .tabs{gap:10px}
-  .tab{padding:18px 26px}
-  .tab span{font-size:26px}
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;margin-bottom:44px}
+  .tab{padding:18px 6px;min-width:0}
+  .tab span{font-size:24px;white-space:nowrap}
+  .tab small{font-size:9px;letter-spacing:.12em;white-space:nowrap}
   .offer__stage{padding:44px 24px}
   .offer__amount{font-size:112px}
   .choices{grid-template-columns:1fr}
