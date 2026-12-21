@@ -16,6 +16,8 @@
 <body>
 <a class="skip" href="#reel">Skip to the reel</a>
 <div class="grain" aria-hidden="true"></div>
+<div class="progbar" id="progbar" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
 
 <!-- ============ INTRO CURTAIN ============ -->
 <div class="intro" id="intro" aria-hidden="true">
@@ -53,7 +55,7 @@
 <section class="hero" aria-label="Introduction">
   <div class="hero__copy">
     <p class="label reveal">Pre-wedding films &amp; stills</p>
-    <h1 class="hero__title">
+    <h1 class="hero__title" data-split>
       <span class="hl"><span class="big">Quiet</span> love,</span>
       <span class="hl"><em class="italic">loud</em> <span class="big">memories.</span></span>
     </h1>
@@ -71,7 +73,7 @@
   </div>
 
   <div class="hero__art">
-    <figure class="arch arch--main" data-parallax="0.08">
+    <figure class="arch arch--main" data-parallax="0.08" id="archMain">
       <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=85&auto=format&fit=crop" alt="Couple in soft golden light, unposed" />
     </figure>
     <figure class="arch arch--small float" data-parallax="-0.12">
@@ -191,6 +193,27 @@
         <div><h3>You receive the film</h3><p>Graded to the feeling of the day, not to a trend. Your film and stills arrive ready to replay.</p></div>
       </li>
     </ol>
+  </div>
+</section>
+
+<!-- ============ 4b. FRAMES · pinned horizontal strip ============ -->
+<section class="hstrip" aria-label="Frames from our films">
+  <div class="hstrip__sticky">
+    <div class="hstrip__head">
+      <div>
+        <p class="label label--brass">Frames from the films</p>
+        <h2 class="hstrip__title" data-split><span class="big">Every</span> <em class="italic">glance</em> <span class="big">kept.</span></h2>
+      </div>
+      <p class="hstrip__hint">Keep scrolling <span aria-hidden="true">→</span></p>
+    </div>
+    <div class="hstrip__track" id="hTrack">
+      <figure class="hframe"><img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?w=1000&q=80&auto=format&fit=crop" alt="Couple walking through a garden at dusk" loading="lazy" /><figcaption>Dusk walk</figcaption></figure>
+      <figure class="hframe"><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1000&q=80&auto=format&fit=crop" alt="Close embrace in soft light" loading="lazy" /><figcaption>Held close</figcaption></figure>
+      <figure class="hframe"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1000&q=80&auto=format&fit=crop" alt="Couple laughing on a city street" loading="lazy" /><figcaption>Unscripted</figcaption></figure>
+      <figure class="hframe"><img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=1000&q=80&auto=format&fit=crop" alt="Bride and groom in a hallway of arches" loading="lazy" /><figcaption>Hallways</figcaption></figure>
+      <figure class="hframe"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1000&q=80&auto=format&fit=crop" alt="Couple in an open field at golden hour" loading="lazy" /><figcaption>Golden hour</figcaption></figure>
+      <figure class="hframe"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1000&q=80&auto=format&fit=crop" alt="Couple in warm evening light" loading="lazy" /><figcaption>Last light</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -428,7 +451,8 @@
     </div>
   </div>
 
-  <div class="wrap foot__base">
+  <p class="foot__giant" aria-hidden="true">Velvet <em>Theory</em></p>
+<div class="wrap foot__base">
     <span>© <span id="year">2026</span> Velvet Theory Films</span>
     <span>Pre-wedding films only. We do not shoot weddings.</span>
     <a href="#top" class="link">Back to top ↑</a>
