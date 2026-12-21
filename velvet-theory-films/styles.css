@@ -486,7 +486,7 @@ button{font-family:inherit;cursor:pointer;background:none;border:none;color:inhe
 .form__row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .form__error{color:#E8A0A0;font-size:12px;min-height:20px;letter-spacing:.05em}
 .form__note{font-size:10px;letter-spacing:.12em;color:rgba(242,235,221,.5);margin-top:14px}
-.inquire__success{text-align:center;padding:60px 30px;border:1px solid var(--hairline-light)}
+.inquire__success{grid-column:1/-1;text-align:center;padding:60px 30px;border:1px solid var(--hairline-light)}
 .success__seal{
   width:72px;height:72px;margin:0 auto 24px;border-radius:50%;
   border:1px solid var(--brass);display:flex;align-items:center;justify-content:center;

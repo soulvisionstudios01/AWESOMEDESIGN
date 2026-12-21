@@ -83,7 +83,7 @@
 <section class="hero" id="hero">
   <div class="hero__media">
     <!-- Fallback still (Ken Burns) — visible if video can't load -->
-    <img class="hero__fallback" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80&auto=format&fit=crop" alt="" />
+    <img fetchpriority="high" class="hero__fallback" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80&auto=format&fit=crop" alt="" />
     <!--
       BACKGROUND FILM — swap these sources with your own MP4 when ready.
       Poster below is a confirmed Mixkit frame; if the video fails, the
@@ -92,6 +92,7 @@
     <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="auto"
       poster="https://assets.mixkit.co/videos/40601/40601-thumb-720-0.jpg">
       <source src="https://assets.mixkit.co/videos/40601/40601-720.mp4" type="video/mp4" />
+      <source src="https://assets.mixkit.co/videos/4664/4664-720.mp4" type="video/mp4" />
       <source src="https://assets.mixkit.co/videos/40601/40601-1080.mp4" type="video/mp4" />
     </video>
     <div class="hero__scrim"></div>
@@ -144,14 +145,14 @@
   </div>
 
   <div class="gallery__strip" id="galleryStrip" tabindex="0" aria-label="Pre-wedding gallery — drag or scroll">
-    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=900&q=80&auto=format&fit=crop" alt="Couple embracing in soft light" data-full="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1600&q=85&auto=format&fit=crop" /><figcaption>Aarav &amp; Meera · Udaipur</figcaption></figure>
-    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=900&q=80&auto=format&fit=crop" alt="Couple holding hands at sunset" data-full="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=85&auto=format&fit=crop" /><figcaption>Kabir &amp; Sana · Goa</figcaption></figure>
-    <figure class="gallery__item gallery__item--tall"><img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=900&q=80&auto=format&fit=crop" alt="Couple laughing together" data-full="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=1600&q=85&auto=format&fit=crop" /><figcaption>Arjun &amp; Priya · Hyderabad</figcaption></figure>
-    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?w=900&q=80&auto=format&fit=crop" alt="Couple in warm evening light" data-full="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?w=1600&q=85&auto=format&fit=crop" /><figcaption>Rohan &amp; Ananya · Jaipur</figcaption></figure>
-    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=900&q=80&auto=format&fit=crop" alt="Bride in traditional dress" data-full="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=85&auto=format&fit=crop" /><figcaption>Zoya &amp; Imran · Lucknow</figcaption></figure>
-    <figure class="gallery__item gallery__item--tall"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900&q=80&auto=format&fit=crop" alt="Couple walking together" data-full="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=85&auto=format&fit=crop" /><figcaption>Dev &amp; Tara · Kerala</figcaption></figure>
-    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=900&q=80&auto=format&fit=crop" alt="Couple smiling at each other" data-full="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1600&q=85&auto=format&fit=crop" /><figcaption>Nikhil &amp; Riya · Mumbai</figcaption></figure>
-    <figure class="gallery__item"><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=900&q=80&auto=format&fit=crop" alt="Couple holding hands" data-full="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1600&q=85&auto=format&fit=crop" /><figcaption>Aditya &amp; Kavya · Bengaluru</figcaption></figure>
+    <figure class="gallery__item"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=900&q=80&auto=format&fit=crop" alt="Couple embracing in soft light" data-full="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1600&q=85&auto=format&fit=crop" /><figcaption>Aarav &amp; Meera · Udaipur</figcaption></figure>
+    <figure class="gallery__item"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=900&q=80&auto=format&fit=crop" alt="Couple holding hands at sunset" data-full="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1600&q=85&auto=format&fit=crop" /><figcaption>Kabir &amp; Sana · Goa</figcaption></figure>
+    <figure class="gallery__item gallery__item--tall"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=900&q=80&auto=format&fit=crop" alt="Couple laughing together" data-full="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=1600&q=85&auto=format&fit=crop" /><figcaption>Arjun &amp; Priya · Hyderabad</figcaption></figure>
+    <figure class="gallery__item"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?w=900&q=80&auto=format&fit=crop" alt="Couple in warm evening light" data-full="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?w=1600&q=85&auto=format&fit=crop" /><figcaption>Rohan &amp; Ananya · Jaipur</figcaption></figure>
+    <figure class="gallery__item"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=900&q=80&auto=format&fit=crop" alt="Bride in traditional dress" data-full="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1600&q=85&auto=format&fit=crop" /><figcaption>Zoya &amp; Imran · Lucknow</figcaption></figure>
+    <figure class="gallery__item gallery__item--tall"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900&q=80&auto=format&fit=crop" alt="Couple walking together" data-full="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=85&auto=format&fit=crop" /><figcaption>Dev &amp; Tara · Kerala</figcaption></figure>
+    <figure class="gallery__item"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=900&q=80&auto=format&fit=crop" alt="Couple smiling at each other" data-full="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1600&q=85&auto=format&fit=crop" /><figcaption>Nikhil &amp; Riya · Mumbai</figcaption></figure>
+    <figure class="gallery__item"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=900&q=80&auto=format&fit=crop" alt="Couple holding hands" data-full="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1600&q=85&auto=format&fit=crop" /><figcaption>Aditya &amp; Kavya · Bengaluru</figcaption></figure>
   </div>
   <div class="gallery__progress"><span id="galleryProgress"></span></div>
   <p class="gallery__hint">Drag to explore · Click any frame to view</p>
@@ -174,7 +175,7 @@
     </div>
     <div class="philosophy__media reveal">
       <span class="dashed-ring" aria-hidden="true"></span>
-      <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1000&q=80&auto=format&fit=crop" alt="Couple in motion, laughing" />
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1000&q=80&auto=format&fit=crop" alt="Couple in motion, laughing" />
       <p class="philosophy__caption">Made of moments, not poses.</p>
     </div>
   </div>
@@ -189,10 +190,10 @@
     </div>
   </div>
   <div class="stills__collage" id="stillsCollage" aria-live="polite">
-    <figure class="stills__img stills__img--a"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&q=80&auto=format&fit=crop" alt="Bridal portrait" /></figure>
-    <figure class="stills__img stills__img--b"><img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=800&q=80&auto=format&fit=crop" alt="Bride detail" /></figure>
-    <figure class="stills__img stills__img--c"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80&auto=format&fit=crop" alt="Couple with sparklers" /></figure>
-    <figure class="stills__img stills__img--d"><img src="https://images.unsplash.com/photo-1526045478516-99145907023c?w=800&q=80&auto=format&fit=crop" alt="Couple embracing" /></figure>
+    <figure class="stills__img stills__img--a"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&q=80&auto=format&fit=crop" alt="Bridal portrait" /></figure>
+    <figure class="stills__img stills__img--b"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=800&q=80&auto=format&fit=crop" alt="Bride detail" /></figure>
+    <figure class="stills__img stills__img--c"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80&auto=format&fit=crop" alt="Couple with sparklers" /></figure>
+    <figure class="stills__img stills__img--d"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1526045478516-99145907023c?w=800&q=80&auto=format&fit=crop" alt="Couple embracing" /></figure>
   </div>
   <div class="wrap stills__foot reveal">
     <span class="stills__nav"><button id="stillsPrev">PREV</button><i>/</i><button id="stillsNext">NEXT</button></span>
@@ -210,7 +211,7 @@
     <div class="films__grid">
       <article class="film-card reveal">
         <button class="film-card__media" data-open-film aria-label="Watch Aarav and Meera film">
-          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80&auto=format&fit=crop" alt="Aarav and Meera pre-wedding film still" />
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80&auto=format&fit=crop" alt="Aarav and Meera pre-wedding film still" />
           <span class="film-card__play"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
         </button>
         <h3>AARAV &amp; MEERA</h3>
@@ -220,7 +221,7 @@
 
       <article class="film-card film-card--arch reveal">
         <button class="film-card__media" data-open-film aria-label="Watch Kabir and Sana film">
-          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80&auto=format&fit=crop" alt="Kabir and Sana pre-wedding film still" />
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80&auto=format&fit=crop" alt="Kabir and Sana pre-wedding film still" />
           <span class="film-card__play"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
         </button>
         <h3>KABIR &amp; SANA</h3>
@@ -230,7 +231,7 @@
 
       <article class="film-card reveal">
         <button class="film-card__media" data-open-film aria-label="Watch Arjun and Priya film">
-          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80&auto=format&fit=crop" alt="Arjun and Priya pre-wedding film still" />
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80&auto=format&fit=crop" alt="Arjun and Priya pre-wedding film still" />
           <span class="film-card__play"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
         </button>
         <h3>ARJUN &amp; PRIYA</h3>
@@ -254,7 +255,7 @@
     </div>
 
     <div class="experience__grid">
-      <figure class="experience__img experience__img--left reveal"><img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=800&q=80&auto=format&fit=crop" alt="Filmmaker at work" /><figcaption>We observe.</figcaption></figure>
+      <figure class="experience__img experience__img--left reveal"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=800&q=80&auto=format&fit=crop" alt="Filmmaker at work" /><figcaption>We observe.</figcaption></figure>
 
       <ol class="experience__steps reveal">
         <li>
@@ -274,7 +275,7 @@
         </li>
       </ol>
 
-      <figure class="experience__img experience__img--right reveal"><img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=800&q=80&auto=format&fit=crop" alt="Photographer framing a shot" /><figcaption>We remember.</figcaption></figure>
+      <figure class="experience__img experience__img--right reveal"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=800&q=80&auto=format&fit=crop" alt="Photographer framing a shot" /><figcaption>We remember.</figcaption></figure>
     </div>
 
     <div class="deliverables reveal">
@@ -291,11 +292,11 @@
 
 <!-- ══════════ 07 · KIND WORDS ══════════ -->
 <section class="kindwords" id="kind-words">
-  <img class="kindwords__bg" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1920&q=80&auto=format&fit=crop" alt="" />
+  <img loading="lazy" decoding="async" class="kindwords__bg" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1920&q=80&auto=format&fit=crop" alt="" />
   <div class="kindwords__scrim"></div>
   <div class="wrap">
     <article class="kindwords__card reveal" id="kindCard">
-      <span class="kindwords__thumb"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=300&q=80&auto=format&fit=crop" alt="" /></span>
+      <span class="kindwords__thumb"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=300&q=80&auto=format&fit=crop" alt="" /></span>
       <p class="eyebrow">KIND WORDS</p>
       <blockquote class="kindwords__quote" id="kindQuote">“VELVET THEORY CAUGHT THE PRICELESS MOMENTS, PERFECTLY!”</blockquote>
       <p class="kindwords__body" id="kindBody">We hired them for our pre-wedding and they delivered far more than a film. They advised us, calmed our big crazy family, and helped us actually enjoy the day. Our entire family was blown away by the pictures. We find ourselves going through the film quite often — and we are blown away every single time.</p>
@@ -438,7 +439,7 @@
 <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Gallery image viewer">
   <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
   <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">←</button>
-  <img id="lightboxImg" src="" alt="" />
+  <img loading="lazy" decoding="async" id="lightboxImg" src="" alt="" />
   <p class="lightbox__caption" id="lightboxCaption"></p>
   <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">→</button>
 </div>

@@ -116,7 +116,7 @@
   const closeLb = () => { lightbox.classList.remove('is-open'); lightbox.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; };
 
   items.forEach((item, i) => {
-    $('img', item).addEventListener('click', () => { if (!dragging) openLb(i); });
+    $('img', item).addEventListener('click', () => { if (!moved) openLb(i); });
   });
   $('#lightboxClose').addEventListener('click', closeLb);
   $('#lightboxPrev').addEventListener('click', () => showLb(lbIndex - 1));
